@@ -1,0 +1,11 @@
+1. Create an application to allow users to login
+2. Create three users
+    {scientist, engineer, security}
+3. Create three passwords
+    pick passwords
+4. Database
+    An array of the usernames and passwords
+    Output the array to a simple text file to store the passwords
+5. Program behaviors
+    login
+        
